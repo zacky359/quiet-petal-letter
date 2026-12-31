@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5eee4">
+<title>For Samsam | A Love Letter</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#492737;--wine:#783b51;--rose:#b96d7c;--paper:#fffaf1;--gold:#a3784c;--muted:#735c60}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 15% 10%,#ead3d2,transparent 44%),radial-gradient(ellipse at 88% 90%,#e0d9c2,transparent 46%),#f5eee4}
+button{font:600 13px system-ui,sans-serif;letter-spacing:.045em;cursor:pointer}
+button:focus-visible{outline:3px solid var(--wine);outline-offset:5px}
+main{min-height:100svh;display:grid;place-items:center;padding:clamp(14px,4vw,48px)}
+.gift{width:min(100%,980px);position:relative;overflow:hidden;background:var(--paper);border:1px solid #c9ae91;border-radius:22px;box-shadow:0 28px 75px #593a3826,0 3px 10px #593a3812}
+.gift:after{content:"";position:absolute;inset:9px;border:1px solid #c9ae9166;border-radius:15px;pointer-events:none}
+.top{display:flex;justify-content:space-between;align-items:center;padding:24px clamp(24px,5vw,58px);border-bottom:1px solid #d9c7b2;gap:12px}
+.label{font:600 10px/1.5 system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--wine)}
+.monogram{font-size:17px;font-style:italic;color:var(--wine)}
+.panel[hidden]{display:none}
+.panel{animation:arrive .7s ease both}
+@keyframes arrive{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.cover{display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:440px}
+.intro{padding:clamp(28px,6vw,72px)}
+.eyebrow{color:var(--gold);font:600 11px/1.5 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+h1,h2,p{margin:0}
+h1{font-size:clamp(42px,6.6vw,78px);font-weight:400;font-style:italic;line-height:1.02;letter-spacing:-.055em;margin:18px 0}
+h2{font-size:clamp(32px,5vw,54px);font-weight:400;font-style:italic;line-height:1.15;margin:12px 0 22px}
+.intro p,.prose p{font-size:clamp(17px,2.2vw,21px);line-height:1.65;color:var(--muted)}
+.primary{border:1px solid var(--wine);color:#fffaf1;background:var(--wine);border-radius:100px;padding:15px 24px;margin-top:25px;box-shadow:0 6px 15px #783b5128}
+.primary:hover{background:#633044}
+.art{position:relative;align-self:stretch;display:grid;place-items:center;background:linear-gradient(145deg,#efe0d5,#e5c9c9);overflow:hidden;min-height:340px}
+.art:before{content:"";position:absolute;inset:18px;border:1px solid #ad866b66;border-radius:180px 180px 12px 12px}
+.botanical{width:100%;max-width:470px;height:auto;position:relative;overflow:visible}
+.bloom{transform-origin:230px 150px;animation:breathe 5s ease-in-out infinite}
+@keyframes breathe{50%{transform:rotate(2deg) scale(1.025)}}
+.foot{padding:18px 28px;text-align:center;border-top:1px solid #d9c7b2;color:var(--gold);font:600 10px system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.reading{max-width:750px;margin:auto;padding:clamp(28px,6vw,68px)}
+.prose p+p{margin-top:17px}
+.prose .sign{font-style:italic;color:var(--wine);font-size:24px}
+.divider{height:1px;background:linear-gradient(90deg,#b68b66,transparent);margin:24px 0}
+.actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:26px}
+.actions button{margin:0}
+.quiet{border:1px solid #bda28f;background:transparent;color:var(--wine);border-radius:100px;padding:14px 19px}
+@media(max-width:680px){.cover{grid-template-columns:1fr}.art{grid-row:1;min-height:0;height:230px}.botanical{max-height:230px}.intro{padding:25px 28px 32px}.top{padding:19px 25px}h1{font-size:46px}.gift{border-radius:17px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}}
+</style>
+</head>
+<body>
+<main>
+<article class="gift">
+<header class="top"><span class="label">The love letters</span><span class="monogram">S &amp; ♥</span></header>
+<section class="panel cover" id="cover">
+ <div class="intro">
+  <div class="eyebrow">A letter just for you</div>
+  <h1>Samsam<br>Jamac Suudi</h1>
+  <p>There are things I carry in my heart that I want you to know.</p>
+  <button class="primary" id="open">Unseal the letter &nbsp; ↗</button>
+ </div>
+ <div class="art" aria-hidden="true">
+ <svg class="botanical" viewBox="0 0 420 440" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="petal" x2=".8" y2="1"><stop stop-color="#f6c4bb"/><stop offset=".5" stop-color="#c77b87"/><stop offset="1" stop-color="#93475e"/></linearGradient>
+  <linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#a8ad86"/><stop offset="1" stop-color="#687652"/></linearGradient>
+  <g id="petalshape"><path d="M0 0 C-30 -12 -49 -54 -20 -70 C-7 -79 0 -65 5 -66 C28 -78 40 -55 28 -34 C18 -17 8 -5 0 0Z" fill="url(#petal)" stroke="#a95e70" stroke-width="1.1"/></g>
+  <g id="leafshape"><path d="M0 0 Q-36 -4 -49 -36 Q-13 -36 0 0Z" fill="url(#leaf)" stroke="#74805e"/><path d="M0 0 L-43 -31" fill="none" stroke="#d1c7a3" stroke-width="1"/></g>
+ </defs>
+ <g fill="none" stroke="#76815e" stroke-width="3" stroke-linecap="round">
+  <path d="M208 389 Q235 260 230 150 M209 382 Q147 276 105 229 M211 379 Q293 305 325 230"/>
+ </g>
+ <g>
+  <use href="#leafshape" transform="translate(217 333) rotate(13)"/>
+  <use href="#leafshape" transform="translate(226 292) rotate(160)"/>
+  <use href="#leafshape" transform="translate(229 252) rotate(18) scale(.85)"/>
+  <use href="#leafshape" transform="translate(165 313) rotate(-13)"/>
+  <use href="#leafshape" transform="translate(145 281) rotate(128) scale(.8)"/>
+  <use href="#leafshape" transform="translate(268 321) rotate(176)"/>
+  <use href="#leafshape" transform="translate(294 288) rotate(53) scale(.8)"/>
+ </g>
+ <g transform="translate(105 229) scale(.56)">
+  <use href="#petalshape"/><use href="#petalshape" transform="rotate(65)"/><use href="#petalshape" transform="rotate(130)"/><use href="#petalshape" transform="rotate(195)"/><use href="#petalshape" transform="rotate(260)"/><use href="#petalshape" transform="rotate(315)"/>
+  <circle r="12" fill="#b46b70"/>
+ </g>
+ <g transform="translate(325 230) scale(.45)">
+  <use href="#petalshape"/><use href="#petalshape" transform="rotate(72)"/><use href="#petalshape" transform="rotate(144)"/><use href="#petalshape" transform="rotate(216)"/><use href="#petalshape" transform="rotate(288)"/>
+  <circle r="12" fill="#b46b70"/>
+ </g>
+ <g class="bloom">
+  <g transform="translate(230 150)">
+   <use href="#petalshape"/><use href="#petalshape" transform="rotate(51)"/><use href="#petalshape" transform="rotate(102)"/><use href="#petalshape" transform="rotate(154)"/><use href="#petalshape" transform="rotate(205)"/><use href="#petalshape" transform="rotate(257)"/><use href="#petalshape" transform="rotate(308)"/>
+   <g transform="scale(.61) rotate(24)"><use href="#petalshape"/><use href="#petalshape" transform="rotate(72)"/><use href="#petalshape" transform="rotate(144)"/><use href="#petalshape" transform="rotate(216)"/><use href="#petalshape" transform="rotate(288)"/></g>
+   <circle r="9" fill="#9c5265"/><path d="M-5 1 Q-2 -7 5 -2 Q8 4 0 5" fill="none" stroke="#e3a7a1" stroke-width="2"/>
+  </g>
+ </g>
+ <g fill="#a3784c"><path d="M115 108 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3Z"/><path d="M321 92 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2Z"/><circle cx="139" cy="91" r="2"/><circle cx="342" cy="134" r="2"/></g>
+ </svg>
+ </div>
+</section>
+<section class="panel reading" id="letter" hidden>
+ <div class="eyebrow">01 &nbsp; / &nbsp; The letter</div>
+ <h2 tabindex="-1">My dear Samsam,</h2>
+ <div class="divider"></div>
+ <div class="prose">
+ <p>Sometimes I think about how quietly you became such an important part of my life. I find myself wanting to tell you the little things about my day, because sharing them with you makes them feel meaningful.</p>
+ <p>I love the warmth in your heart. I love that a conversation with you can stay with me long after it ends. Being loved by you is something I never want to take for granted.</p>
+ <p>I hope you know you can lean on me. I want to listen when you need to talk, give you space when you need it, and stand beside you with patience and respect. Your peace matters to me.</p>
+ <p class="sign">I love you, Samsam. Thank you for being yourself with me.</p>
+ </div>
+ <div class="actions"><button class="primary" id="next">A prayer for you &nbsp; →</button></div>
+</section>
+<section class="panel reading" id="prayer" hidden>
+ <div class="eyebrow">02 &nbsp; / &nbsp; A dua</div>
+ <h2 tabindex="-1">My prayer for you</h2>
+ <div class="divider"></div>
+ <div class="prose">
+ <p>May Allah protect you, ease whatever weighs on your heart, and grant you health, peace, and barakah in all that you do.</p>
+ <p>May He guide us toward what is good, keep our intentions sincere, and bless our bond with kindness, patience, and respect. I pray that we always bring each other closer to goodness.</p>
+ <p class="sign">Aamiin. With all my love, always.</p>
+ </div>
+ <div class="actions"><button class="quiet" id="again">Read the letter again</button><button class="quiet" id="home">Back to the cover</button></div>
+</section>
+<footer class="foot">For Samsam &nbsp; · &nbsp; With love</footer>
+</article>
+</main>
+<script>
+function show(id){
+ document.querySelectorAll('.panel').forEach(p=>p.hidden=p.id!==id);
+ const p=document.getElementById(id);
+ (p.querySelector('h2')||p.querySelector('button')).focus({preventScroll:true});
+ window.scrollTo({top:0,behavior:'instant'});
+}
+document.getElementById('open').onclick=()=>show('letter');
+document.getElementById('next').onclick=()=>show('prayer');
+document.getElementById('again').onclick=()=>show('letter');
+document.getElementById('home').onclick=()=>show('cover');
+</script>
+</body>
+</html>
